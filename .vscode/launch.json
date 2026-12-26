@@ -10,7 +10,7 @@
             "request": "launch",
             "preLaunchTask": "build",
             // If you have changed target frameworks, make sure to update the program path.
-            "program": "${workspaceFolder}/DynamicRun/bin/Debug/netcoreapp3.0/DynamicRun.dll",
+            "program": "${workspaceFolder}/DynamicRun/bin/Debug/net11.0/DynamicRun.dll",
             "args": [],
             "cwd": "${workspaceFolder}/DynamicRun",
             // For more information about the 'console' field, see https://github.com/OmniSharp/omnisharp-vscode/blob/master/debugger-launchjson.md#console-terminal-window
