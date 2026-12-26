@@ -1,10 +1,15 @@
 ﻿using System;
 
-var hello = $"{Hello.World} from {args[0]}!";
-    
-Console.WriteLine(hello);
+Greeting greeting = new Hello("World");
 
-static class Hello
+var text = greeting switch // C# 15 union types, exhaustive without a default case
 {
-    public static string World => field ??= "Hello World"; // C# 14 field keyword
-}
+    Hello hello => $"Hello {hello.Name} from {args[0]}!",
+    Goodbye goodbye => $"Goodbye {goodbye.Name} from {args[0]}!"
+};
+
+Console.WriteLine(text);
+
+record Hello(string Name);
+record Goodbye(string Name);
+union Greeting(Hello, Goodbye);
